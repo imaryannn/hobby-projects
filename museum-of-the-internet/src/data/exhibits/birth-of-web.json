@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "id": "birth-of-web",
+    "title": "Birth of the Web",
+    "years": [1990, 1995],
+    "slug": "birth-of-web",
+    "description": "The World Wide Web was born in a Swiss lab. What began as a tool for sharing scientific papers became the foundation of modern life.",
+    "color": "#f8f5f0",
+    "ambientColor": "#e8e0d0",
+    "accentColor": "#2a2a2a"
+  },
+  "exhibits": [
+    {
+      "id": "tim-berners-lee",
+      "title": "Sir Tim Berners-Lee",
+      "description": "In 1989, British computer scientist Tim Berners-Lee proposed a distributed information system at CERN. By 1990, he had written the first web browser, the first web server, and the HTML language. He gave the technology away for free, changing the world forever.",
+      "year": 1989,
+      "category": "people",
+      "funFacts": [
+        "Berners-Lee's original proposal was titled 'Information Management: A Proposal'",
+        "He never patented the Web, ensuring it remained free and open",
+        "The first web page was about the World Wide Web project itself",
+        "Berners-Lee was knighted in 2004 for his work"
+      ],
+      "references": ["W3C", "CERN", "Internet Hall of Fame"],
+      "tags": ["inventor", "cern", "html", "browser", "web"]
+    },
+    {
+      "id": "first-website",
+      "title": "The First Website",
+      "description": "The world's first website, info.cern.ch, went live on August 6, 1991. It explained what the World Wide Web was, how to set up a server, and how to create hyperlinks. A simple page that started a revolution.",
+      "year": 1991,
+      "category": "website",
+      "funFacts": [
+        "The original page still exists at its CERN address",
+        "It was served from Tim Berners-Lee's NeXT computer",
+        "The page had no images, no colors, and no styling",
+        "CERN restored the first URL in 2013 for the web's 20th anniversary"
+      ],
+      "references": ["CERN Restores First Website"],
+      "tags": ["first", "cern", "html", "history"]
+    },
+    {
+      "id": "html-birth",
+      "title": "HTML — The Language of the Web",
+      "description": "HyperText Markup Language was the breakthrough. It allowed documents to link to each other across the internet using hyperlinks. Early HTML had just 18 tags — no images, no tables, no CSS.",
+      "year": 1991,
+      "category": "language",
+      "funFacts": [
+        "HTML stood for HyperText Markup Language",
+        "The first version had no support for images",
+        "The <a> tag (anchor) is the single most important HTML element",
+        "HTML 2.0 was standardized in 1995 by the IETF"
+      ],
+      "references": ["HTML Specification History", "W3C"],
+      "tags": ["html", "language", "standard", "hyperlink"]
+    },
+    {
+      "id": "mosaic-browser",
+      "title": "NCSA Mosaic — The First Popular Browser",
+      "description": "Mosaic, released in 1993, was the first web browser to display images inline with text instead of in a separate window. It made the web visually accessible and sparked the internet boom. Its developers later founded Netscape.",
+      "year": 1993,
+      "category": "browser",
+      "funFacts": [
+        "Mosaic was developed at the University of Illinois",
+        "It was free for non-commercial use",
+        "Mosaic inspired Netscape Navigator, which dominated the 90s",
+        "The browser had a distinctive purple and green logo"
+      ],
+      "references": ["NCSA", "Marc Andreessen"],
+      "tags": ["browser", "mosaic", "gui", "images"]
+    },
+    {
+      "id": "netscape-navigator",
+      "title": "Netscape Navigator",
+      "description": "Released in 1994, Netscape Navigator quickly became the dominant web browser. Its IPO in 1995 was a landmark event that kicked off the dot-com bubble. At its peak, Netscape held nearly 90% of the browser market.",
+      "year": 1994,
+      "category": "browser",
+      "funFacts": [
+        "Netscape's IPO made instant millionaires of its founders",
+        "The browser cost $49 — a radical idea today",
+        "Netscape's 'N' logo with the comet became iconic",
+        "The company's downfall against Internet Explorer led to the 'Browser Wars'"
+      ],
+      "references": ["Browser Wars", "Netscape IPO"],
+      "tags": ["browser", "netscape", "dot-com", "90s"]
+    },
+    {
+      "id": "dial-up-internet",
+      "title": "Dial-Up — The Sound of Connection",
+      "description": "Before broadband, connecting to the internet meant a screeching modem, busy phone lines, and agonizingly slow speeds. Peak speed: 56 kbps. Downloading a single song could take 30 minutes. Yet it felt like magic.",
+      "year": [1990, 2000],
+      "category": "technology",
+      "funFacts": [
+        "The dial-up handshake sound was data being negotiated between modems",
+        "56 kbps was the theoretical maximum — real speeds were often 28.8 kbps",
+        "You couldn't use the phone and internet simultaneously",
+        "'You've got mail' became one of the most recognized phrases of the era"
+      ],
+      "references": ["Modem History"],
+      "tags": ["dialup", "modem", "isp", "90s", "aol"]
+    },
+    {
+      "id": "first-web-server",
+      "title": "The First Web Server",
+      "description": "Tim Berners-Lee used a NeXTcube workstation as the world's first web server. The machine, still at CERN, had a sticky note label: 'This machine is a server. DO NOT POWER IT DOWN!'",
+      "year": 1990,
+      "category": "technology",
+      "funFacts": [
+        "The NeXTcube was Steve Jobs' computer after he left Apple",
+        "The server ran on port 80, which became the standard for HTTP",
+        "CERN's server handled only a few thousand requests per day at first",
+        "The original machine still exists at CERN"
+      ],
+      "references": ["CERN", "NeXT"],
+      "tags": ["server", "cern", "next", "hardware", "first"]
+    },
+    {
+      "id": "hyperlink-invention",
+      "title": "The Hyperlink — The Web's Atomic Unit",
+      "description": "The hyperlink is what makes the web a 'web'. Inspired by Vannevar Bush's Memex and Ted Nelson's Project Xanadu, the simple blue underlined link connected ideas across the planet. It remains the web's most powerful invention.",
+      "year": 1965,
+      "category": "concept",
+      "funFacts": [
+        "The concept of hypertext predates the web by 25 years",
+        "Tim Berners-Lee's key insight was making links bidirectional in concept",
+        "The default blue underlined link style was the first CSS ever written",
+        "Clicking a link is called 'following' it — a term from hypertext theory"
+      ],
+      "references": ["Ted Nelson", "Vannevar Bush", "Hypertext History"],
+      "tags": ["hyperlink", "link", "hypertext", "concept"]
+    }
+  ],
+  "interactive": [
+    {
+      "id": "crt-monitor",
+      "type": "model",
+      "title": "CRT Terminal",
+      "description": "An interactive CRT monitor displaying the first web page.",
+      "config": {}
+    },
+    {
+      "id": "dialup-simulator",
+      "type": "simulation",
+      "title": "Dial-Up Experience",
+      "description": "Hear the modem and experience 56k speeds.",
+      "config": {}
+    },
+    {
+      "id": "html-playground",
+      "type": "simulation",
+      "title": "Early HTML Playground",
+      "description": "Write simple HTML and see it render like 1991.",
+      "config": {}
+    }
+  ]
+}

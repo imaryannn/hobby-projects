@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "search-revolution",
+    "title": "Search Revolution",
+    "years": [1995, 2005],
+    "slug": "search-revolution",
+    "description": "How we learned to find things on the web.",
+    "color": "#e8eef5",
+    "ambientColor": "#c0d0e0",
+    "accentColor": "#1a2a3a"
+  },
+  "exhibits": [
+    {
+      "id": "yahoo",
+      "title": "Yahoo! — The First Directory",
+      "description": "Founded in 1994 by Jerry Yang and David Filo, Yahoo! began as a hand-curated directory of websites. It was the internet's first great discovery tool — a list of links organized by category. Before Google, Yahoo! was the front page of the web.",
+      "year": 1994,
+      "category": "website",
+      "funFacts": [
+        "Yahoo! stood for 'Yet Another Hierarchical Officious Oracle'",
+        "The exclamation mark was inspired by the phrase 'yee-haw!'",
+        "At its peak, Yahoo! was valued at over $125 billion",
+        "Yahoo! rejected a $44 billion buyout offer from Microsoft in 2008"
+      ],
+      "references": ["Yahoo History"],
+      "tags": ["yahoo", "directory", "search", "portal"]
+    },
+    {
+      "id": "altavista",
+      "title": "AltaVista — The First Full-Text Search",
+      "description": "AltaVista, launched in 1995, was the first search engine to index the full text of web pages. It offered advanced boolean queries and became the gold standard for search until Google surpassed it. Its speed and thoroughness were revolutionary.",
+      "year": 1995,
+      "category": "website",
+      "funFacts": [
+        "AltaVista was created by researchers at Digital Equipment Corporation",
+        "It initially ran on a 64-bit AlphaServer with 130 GB of storage",
+        "AltaVista handled 20 million queries per day by 1997",
+        "The name means 'a high view' in Spanish"
+      ],
+      "references": ["AltaVista History"],
+      "tags": ["altavista", "search", "crawler", "full-text"]
+    },
+    {
+      "id": "google-birth",
+      "title": "Google — The Algorithm That Changed Everything",
+      "description": "In 1998, Larry Page and Sergey Brin launched Google from a garage. Their PageRank algorithm ranked pages by the number and quality of links pointing to them — a radical departure from keyword matching. The clean white homepage became iconic.",
+      "year": 1998,
+      "category": "company",
+      "funFacts": [
+        "Google was initially called 'Backrub' because it analyzed backlinks",
+        "The first Google server was built with LEGO bricks",
+        "Google's homepage was kept minimal because the founders didn't know HTML",
+        "'Google' is a misspelling of 'googol' — the number 1 followed by 100 zeros"
+      ],
+      "references": ["Google History", "PageRank"],
+      "tags": ["google", "pagerank", "search", "algorithm"]
+    },
+    {
+      "id": "pagerank",
+      "title": "PageRank — The Secret Sauce",
+      "description": "PageRank treated links as votes. A page was important if many important pages linked to it. This simple insight made Google vastly more useful than any competitor. The algorithm was patented by Stanford University and licensed to Google.",
+      "year": 1996,
+      "category": "concept",
+      "funFacts": [
+        "PageRank is named after Larry Page, not web pages",
+        "The original PageRank paper is one of the most cited in computer science",
+        "Google still uses over 200 ranking signals beyond PageRank",
+        "The algorithm was initially run on Stanford's website at google.stanford.edu"
+      ],
+      "references": ["PageRank Paper", "Stanford"],
+      "tags": ["pagerank", "algorithm", "google", "link-analysis"]
+    },
+    {
+      "id": "search-ads",
+      "title": "AdWords — The Business Model",
+      "description": "In 2000, Google launched AdWords, a pay-per-click advertising system. It let businesses bid on keywords and pay only when users clicked. This model made Google billions and transformed online advertising forever.",
+      "year": 2000,
+      "category": "concept",
+      "funFacts": [
+        "AdWords was inspired by Bill Gross's GoTo.com (later Overture)",
+        "The first AdWords campaign was for a laser printer company",
+        "Google earns over $200 billion annually from advertising",
+        "The quality score system penalizes irrelevant ads"
+      ],
+      "references": ["AdWords History"],
+      "tags": ["adwords", "advertising", "monetization", "ppc"]
+    }
+  ],
+  "interactive": [
+    {
+      "id": "search-compare",
+      "type": "comparison",
+      "title": "Search Engine Comparison",
+      "description": "See how search results looked on Yahoo, AltaVista, and Google.",
+      "config": {}
+    }
+  ]
+}

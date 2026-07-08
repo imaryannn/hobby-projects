@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "id": "flash-era",
+    "title": "The Flash Era",
+    "years": [2000, 2010],
+    "slug": "flash-era",
+    "description": "Animated, noisy, unapologetic — the web's wild teenage years.",
+    "color": "#f0e8f5",
+    "ambientColor": "#d0c0e0",
+    "accentColor": "#2a1a3a"
+  },
+  "exhibits": [
+    {
+      "id": "macromedia-flash",
+      "title": "Macromedia Flash",
+      "description": "Flash was a multimedia platform that brought animation, interactivity, and audio to the web. Almost every website in the early 2000s had a Flash intro. It enabled things the web couldn't do with HTML alone — but at a cost.",
+      "year": 1996,
+      "category": "technology",
+      "funFacts": [
+        "Flash was originally called 'FutureSplash Animator'",
+        "Flash Player was installed on 98% of internet-connected computers",
+        "YouTube originally used Flash for video playback",
+        "Steve Jobs' 2010 open letter 'Thoughts on Flash' accelerated its decline"
+      ],
+      "references": ["Macromedia", "Adobe Flash History"],
+      "tags": ["flash", "animation", "multimedia", "plugin"]
+    },
+    {
+      "id": "flash-intros",
+      "title": "The Flash Intro",
+      "description": "Every website needed a Flash intro — a 10-second animated sequence with music that played before you could enter the site. Visitors sat through spinning logos and dramatic soundtracks just to reach a homepage. It was excessive, and we loved it.",
+      "year": 2000,
+      "category": "phenomenon",
+      "funFacts": [
+        "\"Skip Intro\" was the most-clicked button on the early web",
+        "Flash intros often had a 'loading' bar that wasn't real",
+        "Many intros were made by teenagers using online tutorials",
+        "The trend died because users hated waiting for content"
+      ],
+      "references": ["Flash Intro History"],
+      "tags": ["flash", "intro", "animation", "2000s"]
+    },
+    {
+      "id": "newgrounds",
+      "title": "Newgrounds — The Animator's Playground",
+      "description": "Newgrounds was the central hub for Flash animation. It launched in 1995 and became the launching pad for an entire generation of animators, game developers, and internet culture creators. Portal: The Flash Game, Alien Hominid, and many icons started here.",
+      "year": 1995,
+      "category": "website",
+      "funFacts": [
+        "Newgrounds was founded by Tom Fulp while he was in college",
+        "The iconic 'Pico' mascot was created for a single game",
+        "Newgrounds still operates today as a game distribution platform",
+        "The 'Friday Night Funkin'' phenomenon started on Newgrounds in 2020"
+      ],
+      "references": ["Newgrounds History", "Tom Fulp"],
+      "tags": ["newgrounds", "flash", "animation", "gaming", "community"]
+    },
+    {
+      "id": "flash-games",
+      "title": "Flash Games",
+      "description": "Flash made browser gaming possible. From Stick RPG to Line Rider, from Club Penguin to Bloons, millions of people played Flash games during computer lab hours. Entire sites like Miniclip and Addicting Games were built entirely around Flash content.",
+      "year": [2000, 2010],
+      "category": "phenomenon",
+      "funFacts": [
+        "The 'Stick Figure' genre was born entirely in Flash",
+        "Line Rider was originally a physics demo posted on deviantART",
+        "Club Penguin was a Flash game before Disney bought it for $350 million",
+        "The 'This is the Only Game on the Internet' series defined the era"
+      ],
+      "references": ["Flash Game History"],
+      "tags": ["games", "flash", "miniclip", "browser-games"]
+    },
+    {
+      "id": "flash-decline",
+      "title": "The Decline of Flash",
+      "description": "Flash died for many reasons: security vulnerabilities, poor mobile support, battery drain, and the rise of HTML5. Apple refused to support it on iOS. In 2017, Adobe announced end-of-life. By 2021, Flash was officially gone — but its impact on the web is unforgettable.",
+      "year": 2010,
+      "category": "technology",
+      "funFacts": [
+        "Flash had over 1,000 documented security vulnerabilities",
+        "HTML5 was developed specifically to replace Flash",
+        "The Internet Archive preserves thousands of Flash animations using an emulator called Ruffle",
+        "Adobe Flash Professional was rebranded as Adobe Animate in 2016"
+      ],
+      "references": ["Adobe Flash EOL", "Ruffle Emulator"],
+      "tags": ["flash", "end-of-life", "html5", "security"]
+    }
+  ],
+  "interactive": [
+    {
+      "id": "flash-player",
+      "type": "simulation",
+      "title": "Flash Player Simulation",
+      "description": "Experience a mock Flash intro with period-appropriate effects.",
+      "config": {}
+    }
+  ]
+}
